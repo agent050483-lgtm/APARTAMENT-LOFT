@@ -1,0 +1,801 @@
+<!DOCTYPE html>
+<html lang="uk" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Дворівневі Апартаменти-Лофт у Старому місті — Кам'янець-Подільський</title>
+  <meta name="description" content="Дворівневі апартаменти-лофт у самому серці Старого міста Кам'янця-Подільського. Вул. Іоанно-Предтечинська, 6. Проживання з тваринами (Pet-Friendly), онлайн-бронювання, локація поруч із Ратушею та Фортецею." />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+          },
+          colors: {
+            obsidian: '#0B0F17',
+            charcoal: '#131926',
+            gold: {
+              400: '#E5C158',
+              500: '#D4AF37',
+              600: '#B59224',
+            }
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    body {
+      background-color: #0B0F17;
+      color: #F3F4F6;
+    }
+    .glass-card {
+      background: rgba(19, 25, 38, 0.82);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border: 1px solid rgba(212, 175, 55, 0.2);
+    }
+    .gold-gradient {
+      background: linear-gradient(135deg, #E5C158 0%, #D4AF37 50%, #A9831B 100%);
+    }
+    input[type="date"]::-webkit-calendar-picker-indicator {
+      filter: invert(1);
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body class="font-sans antialiased selection:bg-gold-500 selection:text-obsidian">
+
+  <!-- Top Navigation -->
+  <header class="fixed top-0 inset-x-0 z-50 glass-card border-b border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+      <a href="#" class="flex items-center gap-3 group">
+        <div class="w-10 h-10 rounded-xl gold-gradient flex items-center justify-center text-obsidian font-serif font-bold text-2xl shadow-lg">
+          L
+        </div>
+        <div>
+          <span class="font-serif text-xl sm:text-2xl font-bold tracking-wide text-white block leading-none">OLD TOWN LOFT</span>
+          <span class="text-[11px] uppercase tracking-[0.22em] text-gold-400">Kamianets-Podilskyi</span>
+        </div>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-7 text-sm font-medium text-gray-300">
+        <a href="#about" class="hover:text-gold-400 transition">Про лофт</a>
+        <a href="#gallery" class="hover:text-gold-400 transition">Фото</a>
+        <a href="#pets" class="hover:text-gold-400 transition">З тваринами</a>
+        <a href="#location" class="hover:text-gold-400 transition">Що поруч</a>
+        <a href="#booking" class="hover:text-gold-400 transition">Бронювання</a>
+      </nav>
+
+      <div class="flex items-center gap-3">
+        <!-- Currency Switcher -->
+        <div class="bg-obsidian/90 border border-white/15 rounded-lg p-1 flex text-xs font-semibold">
+          <button onclick="setCurrency('UAH')" id="cur-UAH" class="px-2.5 py-1 rounded bg-gold-500 text-obsidian transition">UAH</button>
+          <button onclick="setCurrency('EUR')" id="cur-EUR" class="px-2.5 py-1 rounded text-gray-300 hover:text-white transition">EUR</button>
+          <button onclick="setCurrency('USD')" id="cur-USD" class="px-2.5 py-1 rounded text-gray-300 hover:text-white transition">USD</button>
+        </div>
+
+        <a href="#booking" class="hidden sm:inline-flex items-center gap-2 gold-gradient text-obsidian font-bold text-sm px-5 py-2.5 rounded-xl hover:opacity-95 transition shadow-lg shadow-gold-500/20">
+          Забронювати
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="relative pt-28 pb-16 lg:pt-36 lg:pb-24 overflow-hidden">
+    <div class="absolute inset-0 z-0">
+      <img src="images/loft-main.jpg" alt="Дворівневі Апартаменти-Лофт у Старому місті" class="w-full h-full object-cover opacity-30 scale-105" />
+      <div class="absolute inset-0 bg-gradient-to-b from-obsidian/80 via-obsidian/85 to-obsidian"></div>
+    </div>
+
+    <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-12 gap-12 items-center">
+        <div class="lg:col-span-7 space-y-6">
+          <div class="flex flex-wrap items-center gap-2.5">
+            <span class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full glass-card text-xs font-semibold text-gold-400 tracking-wide">
+              <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+              Рейтинг 9.4 / 10 • Понад 1 020 відгуків
+            </span>
+            <span class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-emerald-500/15 border border-emerald-400/30 text-xs font-semibold text-emerald-300">
+              🐾 Можна з тваринами
+            </span>
+          </div>
+
+          <h1 class="font-serif text-4xl sm:text-5xl lg:text-6xl font-bold text-white leading-[1.1]">
+            Дворівневі Апартаменти-Лофт <span class="text-gold-400 italic">у Старому місті</span>
+          </h1>
+
+          <p class="text-gray-300 text-base sm:text-lg max-w-2xl leading-relaxed">
+            Затишний дворівневий простір на <strong>вул. Іоанно-Предтечинській, 6</strong> в історичному центрі Кам'янця-Подільського. Окрема спальна антресоль на другому поверсі, обладнана кухня, автономне тепло та гостинність для мандрівників із домашніми улюбленцями.
+          </p>
+
+          <div class="flex flex-wrap items-center gap-4 pt-2">
+            <a href="#booking" class="gold-gradient text-obsidian font-bold px-7 py-4 rounded-xl text-base shadow-xl shadow-gold-500/20 hover:scale-[1.02] transition">
+              Перевірити дати та ціну
+            </a>
+            <a href="tel:+380970730767" class="glass-card px-6 py-4 rounded-xl text-white font-semibold hover:border-gold-400/50 transition flex items-center gap-2.5">
+              <svg class="w-5 h-5 text-gold-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+              +38 (097) 073-07-67
+            </a>
+          </div>
+
+          <!-- Quick Key Highlights -->
+          <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 pt-6 border-t border-white/10">
+            <div>
+              <span class="text-2xl font-serif font-bold text-gold-400 block">2 рівні</span>
+              <span class="text-xs text-gray-400">Антресольна спальня</span>
+            </div>
+            <div>
+              <span class="text-2xl font-serif font-bold text-gold-400 block">До 4 гостей</span>
+              <span class="text-xs text-gray-400">Ліжка + розкладний диван</span>
+            </div>
+            <div>
+              <span class="text-2xl font-serif font-bold text-gold-400 block">24 / 7</span>
+              <span class="text-xs text-gray-400">Безконтактне заселення</span>
+            </div>
+            <div>
+              <span class="text-2xl font-serif font-bold text-emerald-400 block">Pet-Friendly</span>
+              <span class="text-xs text-gray-400">Раді гостям із тваринами</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Floating Price Card -->
+        <div class="lg:col-span-5">
+          <div class="glass-card rounded-3xl p-6 sm:p-8 shadow-2xl relative overflow-hidden">
+            <div class="absolute top-0 right-0 bg-gold-500 text-obsidian text-[11px] font-bold uppercase tracking-wider px-4 py-1.5 rounded-bl-2xl">
+              Пряма ціна власника
+            </div>
+
+            <div class="mt-2">
+              <span class="text-sm text-gray-400">Вартість проживання від</span>
+              <div class="flex items-baseline gap-2 mt-1">
+                <span id="hero-price" class="text-4xl sm:text-5xl font-serif font-bold text-white">1 350 ₴</span>
+                <span class="text-gray-400 text-sm">/ доба</span>
+              </div>
+              <p class="text-xs text-emerald-400 mt-1.5 font-medium">✓ Знижка 10% при бронюванні від 3 ночей</p>
+            </div>
+
+            <div class="space-y-3 mt-6 pt-6 border-t border-white/10 text-sm text-gray-300">
+              <div class="flex justify-between">
+                <span class="text-gray-400">Адреса:</span>
+                <span class="font-medium text-white text-right">вул. Іоанно-Предтечинська, 6</span>
+              </div>
+              <div class="flex justify-between">
+                <span class="text-gray-400">До Ратуші та площі:</span>
+                <span class="font-medium text-white">3 хв пішки (250 м)</span>
+              </div>
+              <div class="flex justify-between">
+                <span class="text-gray-400">До Старої Фортеці:</span>
+                <span class="font-medium text-white">9 хв пішки (750 м)</span>
+              </div>
+              <div class="flex justify-between">
+                <span class="text-gray-400">Домашні тварини:</span>
+                <span class="font-medium text-emerald-400">Дозволено (Pet-Friendly)</span>
+              </div>
+            </div>
+
+            <a href="#booking" class="mt-7 w-full block text-center gold-gradient text-obsidian font-bold py-3.5 rounded-xl hover:opacity-95 transition">
+              Розрахувати вартість по датах
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About & Architecture Section -->
+  <section id="about" class="py-16 lg:py-24 border-t border-white/5">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-2 gap-12 items-center">
+        <div class="space-y-6">
+          <span class="text-xs uppercase tracking-[0.25em] text-gold-400 font-semibold">Простір та планування</span>
+          <h2 class="font-serif text-3xl sm:text-4xl font-bold text-white">
+            Атмосфера Старого міста у зручному дворівневому форматі
+          </h2>
+          <p class="text-gray-300 leading-relaxed">
+            Апартаменти розташовані в історичній частині Кам'янця-Подільського. Завдяки високим стелям простір поділений на два повноцінні функціональні рівні — знизу розташована простора кухня-вітальня, а на верхньому ярусі облаштована затишна спальна зона.
+          </p>
+
+          <div class="grid sm:grid-cols-2 gap-4 pt-2">
+            <div class="glass-card p-5 rounded-2xl">
+              <h3 class="font-bold text-white text-sm mb-1.5">1-й рівень: Вітальня та кухня</h3>
+              <p class="text-xs text-gray-400 leading-relaxed">Обідній стіл, зручний розкладний диван, обладнана кухня (варильна поверхня, мікрохвильова піч, чайник, кавоварка, холодильник, посуд) та санвузол із душем.</p>
+            </div>
+            <div class="glass-card p-5 rounded-2xl">
+              <h3 class="font-bold text-white text-sm mb-1.5">2-й рівень: Спальна антресоль</h3>
+              <p class="text-xs text-gray-400 leading-relaxed">Затишний верхній ярус із надійним металевим лофт-огородженням, спальними місцями та свіжою постільною білизною для спокійного сну.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-2 gap-4">
+          <img src="images/loft-main.jpg" alt="Дворівневий інтер'єр лофту" class="rounded-2xl h-64 w-full object-cover border border-white/10 shadow-lg" />
+          <img src="images/loft-bed.jpg" alt="Спальна зона на другому ярусі" class="rounded-2xl h-64 w-full object-cover border border-white/10 mt-6 shadow-lg" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Photo Gallery -->
+  <section id="gallery" class="py-16 lg:py-24 bg-charcoal/50 border-t border-white/5">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between mb-10 gap-4">
+        <div>
+          <span class="text-xs uppercase tracking-[0.25em] text-gold-400 font-semibold">Реальні фото об'єкта</span>
+          <h2 class="font-serif text-3xl sm:text-4xl font-bold text-white mt-1">Галерея апартаментів</h2>
+        </div>
+        <p class="text-xs text-gray-400">Натисніть на будь-яке фото для збільшення</p>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5" id="gallery-grid">
+        <div onclick="openLightbox(this.querySelector('img').src)" class="group relative overflow-hidden rounded-2xl cursor-pointer border border-white/10 h-64">
+          <img src="images/loft-main.jpg" alt="Загальний вигляд дворівневого лофту" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" />
+          <div class="absolute inset-0 bg-gradient-to-t from-obsidian/85 via-transparent to-transparent flex items-end p-4">
+            <span class="text-sm font-medium text-white">Загальний вигляд: 1-й та 2-й рівні</span>
+          </div>
+        </div>
+
+        <div onclick="openLightbox(this.querySelector('img').src)" class="group relative overflow-hidden rounded-2xl cursor-pointer border border-white/10 h-64">
+          <img src="images/loft-dining.jpg" alt="Обідня зона та кухня" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" />
+          <div class="absolute inset-0 bg-gradient-to-t from-obsidian/85 via-transparent to-transparent flex items-end p-4">
+            <span class="text-sm font-medium text-white">Обідній стіл та кухонна зона</span>
+          </div>
+        </div>
+
+        <div onclick="openLightbox(this.querySelector('img').src)" class="group relative overflow-hidden rounded-2xl cursor-pointer border border-white/10 h-64">
+          <img src="images/loft-bed.jpg" alt="Спальня на другому рівні" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" />
+          <div class="absolute inset-0 bg-gradient-to-t from-obsidian/85 via-transparent to-transparent flex items-end p-4">
+            <span class="text-sm font-medium text-white">Спальні місця на другому ярусі</span>
+          </div>
+        </div>
+
+        <div onclick="openLightbox(this.querySelector('img').src)" class="group relative overflow-hidden rounded-2xl cursor-pointer border border-white/10 h-64">
+          <img src="images/loft-bath.jpg" alt="Ванна кімната" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" />
+          <div class="absolute inset-0 bg-gradient-to-t from-obsidian/85 via-transparent to-transparent flex items-end p-4">
+            <span class="text-sm font-medium text-white">Санвузол, рушники та гігієнічні засоби</span>
+          </div>
+        </div>
+
+        <div onclick="openLightbox(this.querySelector('img').src)" class="group relative overflow-hidden rounded-2xl cursor-pointer border border-white/10 h-64">
+          <img src="images/loft-window.jpg" alt="Кімната та клімат-контроль" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" />
+          <div class="absolute inset-0 bg-gradient-to-t from-obsidian/85 via-transparent to-transparent flex items-end p-4">
+            <span class="text-sm font-medium text-white">Кімната, кондиціонер та телевізор</span>
+          </div>
+        </div>
+
+        <div onclick="openLightbox(this.querySelector('img').src)" class="group relative overflow-hidden rounded-2xl cursor-pointer border border-white/10 h-64">
+          <img src="images/loft-view.jpg" alt="Вигляд на історичні вежі Старого міста" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" />
+          <div class="absolute inset-0 bg-gradient-to-t from-obsidian/85 via-transparent to-transparent flex items-end p-4">
+            <span class="text-sm font-medium text-white">Вигляд на архітектуру Старого міста</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pet-Friendly Dedicated Banner -->
+  <section id="pets" class="py-14 border-t border-white/5">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="glass-card rounded-3xl p-7 sm:p-10 border border-emerald-400/30 bg-gradient-to-r from-emerald-950/40 via-charcoal to-charcoal flex flex-col lg:flex-row items-start lg:items-center justify-between gap-8">
+        <div class="space-y-3 max-w-2xl">
+          <div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-emerald-500/20 text-emerald-300 text-xs font-bold uppercase tracking-wider">
+            🐾 Pet-Friendly Апартаменти
+          </div>
+          <h2 class="font-serif text-2xl sm:text-3xl font-bold text-white">
+            Подорожуєте з домашнім улюбленцем? Нам це підходить!
+          </h2>
+          <p class="text-sm text-gray-300 leading-relaxed">
+            Ми знаємо, як важко знайти гарне житло у центрі міста, де раді гостям із собаками чи котиками. У наших апартаментах <strong>дозволено проживання з тваринами</strong> за попередньою домовленістю.
+          </p>
+          <ul class="grid sm:grid-cols-2 gap-2 text-xs text-gray-300 pt-1">
+            <li>✓ Зручний перший поверх для швидкого виходу на прогулянку</li>
+            <li>✓ Тиха історична вуличка та сквери поруч для вигулу</li>
+            <li>✓ Безпечне покриття підлоги, яке легко підтримувати в чистоті</li>
+            <li>✓ Просто позначте опцію «З улюбленцем» у формі бронювання</li>
+          </ul>
+        </div>
+        <div class="shrink-0">
+          <a href="#booking" class="inline-flex items-center gap-2 bg-emerald-500 hover:bg-emerald-400 text-obsidian font-bold px-6 py-3.5 rounded-xl text-sm transition shadow-lg">
+            Забронювати з улюбленцем
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Amenities -->
+  <section id="amenities" class="py-16 lg:py-20 border-t border-white/5">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-12">
+        <span class="text-xs uppercase tracking-[0.25em] text-gold-400 font-semibold">Зручності в номері</span>
+        <h2 class="font-serif text-3xl sm:text-4xl font-bold text-white mt-1">Все необхідне для комфортного відпочинку</h2>
+      </div>
+
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        <div class="glass-card p-6 rounded-2xl">
+          <div class="w-11 h-11 rounded-xl bg-gold-500/15 text-gold-400 flex items-center justify-center mb-4 font-bold text-base">Wi-Fi</div>
+          <h3 class="font-bold text-white mb-2">Швидкісний Wi-Fi та TV</h3>
+          <p class="text-sm text-gray-400">Безкоштовний стабільний інтернет для роботи та фільмів, телевізор із плоским екраном.</p>
+        </div>
+
+        <div class="glass-card p-6 rounded-2xl">
+          <div class="w-11 h-11 rounded-xl bg-gold-500/15 text-gold-400 flex items-center justify-center mb-4 font-bold text-lg">☕</div>
+          <h3 class="font-bold text-white mb-2">Власна міні-кухня</h3>
+          <p class="text-sm text-gray-400">Варильна поверхня, холодильник, мікрохвильова піч, електрочайник, кавоварка та набір посуду.</p>
+        </div>
+
+        <div class="glass-card p-6 rounded-2xl">
+          <div class="w-11 h-11 rounded-xl bg-gold-500/15 text-gold-400 flex items-center justify-center mb-4 font-bold text-lg">❄️</div>
+          <h3 class="font-bold text-white mb-2">Кондиціонер та тепло</h3>
+          <p class="text-sm text-gray-400">Кондиціонер для літньої прохолоди, індивідуальне опалення взимку, гаряча вода 24/7 та фен.</p>
+        </div>
+
+        <div class="glass-card p-6 rounded-2xl">
+          <div class="w-11 h-11 rounded-xl bg-gold-500/15 text-gold-400 flex items-center justify-center mb-4 font-bold text-lg">🚗</div>
+          <h3 class="font-bold text-white mb-2">Паркінг та 24/7 заїзд</h3>
+          <p class="text-sm text-gray-400">Безкоштовне паркування поруч із будинком та можливість цілодобового самостійного заселення.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Detailed Neighborhood & Location Section -->
+  <section id="location" class="py-16 lg:py-24 bg-charcoal/40 border-t border-white/5">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-3xl mb-12">
+        <span class="text-xs uppercase tracking-[0.25em] text-gold-400 font-semibold">Локація та інфраструктура</span>
+        <h2 class="font-serif text-3xl sm:text-4xl font-bold text-white mt-1">Що знаходиться поруч з апартаментами</h2>
+        <p class="text-gray-300 text-sm sm:text-base mt-3 leading-relaxed">
+          Апартаменти розташовані на <strong>вул. Іоанно-Предтечинській, 6</strong> — у тихому історичному кварталі Старого міста, звідки до головних пам'яток Кам'янця-Подільського, каньйону річки Смотрич та колоритних ресторанів можна дійти пішки за 2–10 хвилин.
+        </p>
+      </div>
+
+      <!-- 4 Category Cards of Nearby Places -->
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5 mb-12">
+        <div class="glass-card p-6 rounded-2xl space-y-3">
+          <div class="text-gold-400 font-bold text-xs uppercase tracking-wider">🏰 Пам'ятки архітектури</div>
+          <ul class="space-y-2 text-sm text-gray-300">
+            <li class="flex justify-between gap-2"><span>Міська Ратуша та Польський ринок</span><span class="text-gold-400 font-semibold shrink-0">250 м</span></li>
+            <li class="flex justify-between gap-2"><span>Кафедральний костел Петра і Павла</span><span class="text-gold-400 font-semibold shrink-0">400 м</span></li>
+            <li class="flex justify-between gap-2"><span>Вірменський бастіон та криниця</span><span class="text-gold-400 font-semibold shrink-0">350 м</span></li>
+            <li class="flex justify-between gap-2"><span>Стара Фортеця та Замковий міст</span><span class="text-gold-400 font-semibold shrink-0">750 м</span></li>
+          </ul>
+        </div>
+
+        <div class="glass-card p-6 rounded-2xl space-y-3">
+          <div class="text-gold-400 font-bold text-xs uppercase tracking-wider">🍽️ Кав'ярні та ресторани</div>
+          <ul class="space-y-2 text-sm text-gray-300">
+            <li class="flex justify-between gap-2"><span>Атмосферні кав'ярні Старого міста</span><span class="text-gold-400 font-semibold shrink-0">100 м</span></li>
+            <li class="flex justify-between gap-2"><span>Ресторани подільської та європейської кухні</span><span class="text-gold-400 font-semibold shrink-0">150–300 м</span></li>
+            <li class="flex justify-between gap-2"><span>Крафтові кондитерські та пекарні</span><span class="text-gold-400 font-semibold shrink-0">250 м</span></li>
+            <li class="flex justify-between gap-2"><span>Літні тераси на площі Польський ринок</span><span class="text-gold-400 font-semibold shrink-0">250 м</span></li>
+          </ul>
+        </div>
+
+        <div class="glass-card p-6 rounded-2xl space-y-3">
+          <div class="text-gold-400 font-bold text-xs uppercase tracking-wider">🌿 Природа та прогулянки</div>
+          <ul class="space-y-2 text-sm text-gray-300">
+            <li class="flex justify-between gap-2"><span>Оглядові майданчики Смотрицького каньйону</span><span class="text-gold-400 font-semibold shrink-0">200 м</span></li>
+            <li class="flex justify-between gap-2"><span>Сквер «Лебедине озеро» та водоспад</span><span class="text-gold-400 font-semibold shrink-0">900 м</span></li>
+            <li class="flex justify-between gap-2"><span>Новопланівський міст над каньйоном</span><span class="text-gold-400 font-semibold shrink-0">650 м</span></li>
+            <li class="flex justify-between gap-2"><span>Затишні пішохідні вулички для вигулу собак</span><span class="text-gold-400 font-semibold shrink-0">50 м</span></li>
+          </ul>
+        </div>
+
+        <div class="glass-card p-6 rounded-2xl space-y-3">
+          <div class="text-gold-400 font-bold text-xs uppercase tracking-wider">🛍️ Магазини та сервіс</div>
+          <ul class="space-y-2 text-sm text-gray-300">
+            <li class="flex justify-between gap-2"><span>Продуктові крамниці та мінімаркети</span><span class="text-gold-400 font-semibold shrink-0">200 м</span></li>
+            <li class="flex justify-between gap-2"><span>Аптека та банкомати в центрі</span><span class="text-gold-400 font-semibold shrink-0">300 м</span></li>
+            <li class="flex justify-between gap-2"><span>Сувенірні лавки біля Ратуші</span><span class="text-gold-400 font-semibold shrink-0">250 м</span></li>
+            <li class="flex justify-between gap-2"><span>Зупинка транспорту до вокзалу</span><span class="text-gold-400 font-semibold shrink-0">350 м</span></li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Map Embed -->
+      <div class="grid lg:grid-cols-12 gap-8 items-center">
+        <div class="lg:col-span-4 space-y-4">
+          <h3 class="font-serif text-2xl font-bold text-white">Зручний доїзд та навігація</h3>
+          <p class="text-sm text-gray-300 leading-relaxed">
+            <strong>Точна адреса:</strong> м. Кам'янець-Подільський, вул. Іоанно-Предтечинська, 6.
+          </p>
+          <p class="text-xs text-gray-400 leading-relaxed">
+            Від залізничного або автовокзалу сюди можна дістатися на таксі за 7–10 хвилин або маршрутним таксі до зупинки «Старе місто».
+          </p>
+          <div class="pt-2">
+            <a href="https://maps.google.com/?q=Кам'янець-Подільський,+вулиця+Іоанно-Предтечинська,+6" target="_blank" rel="noopener" class="inline-flex items-center gap-2 gold-gradient text-obsidian font-bold px-5 py-3 rounded-xl text-sm hover:opacity-95 transition">
+              Прокласти маршрут у Google Maps →
+            </a>
+          </div>
+        </div>
+
+        <div class="lg:col-span-8">
+          <div class="rounded-3xl overflow-hidden border border-white/15 h-80 sm:h-96 shadow-2xl">
+            <iframe
+              title="Карта розташування апартаментів"
+              src="https://www.google.com/maps?q=48.6756,26.5724&hl=uk&z=16&output=embed"
+              class="w-full h-full border-0"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Booking Engine -->
+  <section id="booking" class="py-16 lg:py-24 bg-charcoal/60 border-t border-white/10">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-12">
+        <span class="text-xs uppercase tracking-[0.25em] text-gold-400 font-semibold">Миттєве бронювання без комісій</span>
+        <h2 class="font-serif text-3xl sm:text-4xl font-bold text-white mt-1">Оберіть дати та забронюйте онлайн</h2>
+        <p class="text-sm text-gray-400 mt-2">Заїзд з 14:00 • Виїзд до 11:00 • Цілодобове заселення • Можна з тваринами</p>
+      </div>
+
+      <div class="grid lg:grid-cols-12 gap-8">
+        <!-- Form -->
+        <form id="booking-form" onsubmit="handleBooking(event)" class="lg:col-span-7 glass-card p-6 sm:p-8 rounded-3xl space-y-6">
+          <div class="grid sm:grid-cols-2 gap-4">
+            <div>
+              <label class="block text-xs font-semibold uppercase tracking-wider text-gray-400 mb-2">Дата заїзду</label>
+              <input type="date" id="checkin" required onchange="calculateTotal()" class="w-full bg-obsidian border border-white/15 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-gold-400" />
+            </div>
+            <div>
+              <label class="block text-xs font-semibold uppercase tracking-wider text-gray-400 mb-2">Дата виїзду</label>
+              <input type="date" id="checkout" required onchange="calculateTotal()" class="w-full bg-obsidian border border-white/15 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-gold-400" />
+            </div>
+          </div>
+
+          <div class="grid sm:grid-cols-2 gap-4">
+            <div>
+              <label class="block text-xs font-semibold uppercase tracking-wider text-gray-400 mb-2">Кількість гостей</label>
+              <select id="guests" onchange="calculateTotal()" class="w-full bg-obsidian border border-white/15 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-gold-400">
+                <option value="1">1 гість</option>
+                <option value="2" selected>2 гості (базовий тариф)</option>
+                <option value="3">3 гості (+200 ₴ / доба)</option>
+                <option value="4">4 гості (+400 ₴ / доба)</option>
+              </select>
+            </div>
+            <div>
+              <label class="block text-xs font-semibold uppercase tracking-wider text-gray-400 mb-2">Ваше ім'я</label>
+              <input type="text" id="guest-name" placeholder="Олександр" required class="w-full bg-obsidian border border-white/15 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-gold-400" />
+            </div>
+          </div>
+
+          <div class="grid sm:grid-cols-2 gap-4">
+            <div>
+              <label class="block text-xs font-semibold uppercase tracking-wider text-gray-400 mb-2">Телефон / Telegram / Viber</label>
+              <input type="tel" id="guest-phone" placeholder="+38 (0__) ___-__-__" required class="w-full bg-obsidian border border-white/15 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-gold-400" />
+            </div>
+            <div>
+              <label class="block text-xs font-semibold uppercase tracking-wider text-gray-400 mb-2">Побажання (порода тварини, час заїзду)</label>
+              <input type="text" id="guest-note" placeholder="Наприклад: будемо з песиком" class="w-full bg-obsidian border border-white/15 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-gold-400" />
+            </div>
+          </div>
+
+          <!-- Extra Options -->
+          <div class="pt-2 border-t border-white/10 space-y-3">
+            <span class="block text-xs font-semibold uppercase tracking-wider text-gray-400">Додаткові опції</span>
+            <label class="flex items-center justify-between p-3.5 rounded-xl bg-emerald-950/30 border border-emerald-500/25 cursor-pointer hover:border-emerald-400/50 transition">
+              <div class="flex items-center gap-3">
+                <input type="checkbox" id="opt-pet" onchange="calculateTotal()" class="w-4 h-4 accent-emerald-500" />
+                <span class="text-sm text-gray-100 font-medium">🐾 Проживання з домашнім улюбленцем (собака / кіт)</span>
+              </div>
+              <span class="text-xs font-semibold text-emerald-400" id="pet-price-label">+200 ₴ разово</span>
+            </label>
+
+            <label class="flex items-center justify-between p-3.5 rounded-xl bg-obsidian/70 border border-white/10 cursor-pointer hover:border-gold-400/40 transition">
+              <div class="flex items-center gap-3">
+                <input type="checkbox" id="opt-early" onchange="calculateTotal()" class="w-4 h-4 accent-gold-500" />
+                <span class="text-sm text-gray-200">Ранній заїзд (з 10:00) або пізній виїзд (до 15:00)</span>
+              </div>
+              <span class="text-xs font-semibold text-gold-400" id="early-price-label">+300 ₴</span>
+            </label>
+          </div>
+
+          <button type="submit" class="w-full gold-gradient text-obsidian font-bold py-4 rounded-xl text-base shadow-xl shadow-gold-500/20 hover:opacity-95 transition">
+            Підтвердити бронювання
+          </button>
+        </form>
+
+        <!-- Price Summary Card -->
+        <div class="lg:col-span-5 space-y-6">
+          <div class="glass-card p-6 sm:p-8 rounded-3xl">
+            <h3 class="font-serif text-2xl font-bold text-white mb-5">Деталі розрахунку</h3>
+
+            <div class="space-y-3.5 text-sm border-b border-white/10 pb-5">
+              <div class="flex justify-between text-gray-300">
+                <span id="summary-nights-label">1 350 ₴ × 2 ночі</span>
+                <span id="summary-base" class="font-semibold text-white">2 700 ₴</span>
+              </div>
+              <div class="flex justify-between text-gray-300" id="summary-extra-guests-row" style="display:none;">
+                <span>Додаткові гості</span>
+                <span id="summary-extra-guests" class="font-semibold text-white">0 ₴</span>
+              </div>
+              <div class="flex justify-between text-gray-300" id="summary-options-row" style="display:none;">
+                <span>Додаткові послуги</span>
+                <span id="summary-options" class="font-semibold text-white">0 ₴</span>
+              </div>
+              <div class="flex justify-between text-emerald-400" id="summary-discount-row" style="display:none;">
+                <span>Знижка 10% (від 3 ночей)</span>
+                <span id="summary-discount" class="font-semibold">-0 ₴</span>
+              </div>
+            </div>
+
+            <div class="flex items-baseline justify-between pt-5">
+              <span class="text-base font-semibold text-gray-200">Разом до сплати:</span>
+              <span id="summary-total" class="text-3xl font-serif font-bold text-gold-400">2 700 ₴</span>
+            </div>
+
+            <p class="text-xs text-gray-400 mt-4 leading-relaxed">
+              Оплата при заселенні або на картку після підтвердження менеджером. Безкоштовне скасування за 48 годин до заїзду.
+            </p>
+          </div>
+
+          <!-- Saved Bookings History -->
+          <div id="my-bookings-box" class="glass-card p-6 rounded-3xl hidden">
+            <h4 class="font-bold text-white text-sm mb-3 flex items-center justify-between">
+              <span>Ваші останні заявки</span>
+              <button onclick="clearBookings()" class="text-xs text-gray-400 hover:text-red-400">Очистити</button>
+            </h4>
+            <div id="bookings-list" class="space-y-2.5 text-xs"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="border-t border-white/10 py-10 bg-obsidian">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-sm text-gray-400">
+      <div>
+        <span class="font-serif text-lg font-bold text-white">OLD TOWN LOFT</span> — Кам'янець-Подільський, вул. Іоанно-Предтечинська, 6
+      </div>
+      <div class="flex items-center gap-6">
+        <a href="tel:+380970730767" class="hover:text-gold-400 transition">+38 (097) 073-07-67</a>
+        <a href="#booking" class="hover:text-gold-400 transition">Бронювання</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Booking Confirmation Modal -->
+  <div id="booking-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/80 backdrop-blur-sm p-4">
+    <div class="glass-card max-w-md w-full rounded-3xl p-7 text-center space-y-5 border border-gold-400/40">
+      <div class="w-16 h-16 rounded-full gold-gradient text-obsidian flex items-center justify-center mx-auto text-3xl font-bold">
+        ✓
+      </div>
+      <h3 class="font-serif text-3xl font-bold text-white">Заявку сформовано!</h3>
+      <p class="text-sm text-gray-300">
+        Номер вашого бронювання: <span id="modal-code" class="font-mono font-bold text-gold-400">#KPL-2026-0000</span>
+      </p>
+      <div id="modal-details" class="bg-obsidian/80 rounded-2xl p-4 text-left text-xs text-gray-300 space-y-1.5 border border-white/10"></div>
+      <div class="flex flex-col gap-2.5 pt-2">
+        <a id="modal-tg-link" href="#" target="_blank" rel="noopener" class="w-full gold-gradient text-obsidian font-bold py-3.5 rounded-xl text-sm hover:opacity-95 transition">
+          Надіслати підтвердження власнику в Telegram
+        </a>
+        <button onclick="closeModal()" class="w-full py-3 rounded-xl text-xs text-gray-400 hover:text-white transition">
+          Закрити вікно
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Lightbox Modal -->
+  <div id="lightbox" onclick="this.classList.add('hidden')" class="fixed inset-0 z-50 hidden bg-black/90 flex items-center justify-center p-4 cursor-zoom-out">
+    <img id="lightbox-img" src="" alt="Перегляд фото" class="max-h-[90vh] max-w-[95vw] rounded-2xl shadow-2xl" />
+  </div>
+
+  <script>
+    const BASE_PRICE_UAH = 1350;
+    const EXTRA_GUEST_UAH = 200;
+    const PET_FEE_UAH = 200;
+    const EARLY_FEE_UAH = 300;
+
+    const RATES = {
+      UAH: { rate: 1, symbol: '₴', after: true },
+      EUR: { rate: 0.0225, symbol: '€', after: false },
+      USD: { rate: 0.024, symbol: '$', after: false }
+    };
+
+    let currentCurrency = 'UAH';
+
+    function formatMoney(uahAmount) {
+      const cfg = RATES[currentCurrency];
+      const converted = Math.round(uahAmount * cfg.rate);
+      const formatted = converted.toLocaleString('uk-UA');
+      return cfg.after ? `${formatted} ${cfg.symbol}` : `${cfg.symbol}${formatted}`;
+    }
+
+    function setCurrency(cur) {
+      currentCurrency = cur;
+      ['UAH', 'EUR', 'USD'].forEach(c => {
+        const btn = document.getElementById(`cur-${c}`);
+        if (c === cur) {
+          btn.className = 'px-2.5 py-1 rounded bg-gold-500 text-obsidian transition';
+        } else {
+          btn.className = 'px-2.5 py-1 rounded text-gray-300 hover:text-white transition';
+        }
+      });
+      document.getElementById('hero-price').textContent = formatMoney(BASE_PRICE_UAH);
+      document.getElementById('pet-price-label').textContent = `+${formatMoney(PET_FEE_UAH)} разово`;
+      document.getElementById('early-price-label').textContent = `+${formatMoney(EARLY_FEE_UAH)}`;
+      calculateTotal();
+    }
+
+    function initDates() {
+      const today = new Date();
+      const tomorrow = new Date(today);
+      tomorrow.setDate(today.getDate() + 1);
+      const dayAfter = new Date(today);
+      dayAfter.setDate(today.getDate() + 3);
+
+      const toISO = d => d.toISOString().split('T')[0];
+      const checkinEl = document.getElementById('checkin');
+      const checkoutEl = document.getElementById('checkout');
+
+      checkinEl.min = toISO(today);
+      checkinEl.value = toISO(tomorrow);
+      checkoutEl.min = toISO(tomorrow);
+      checkoutEl.value = toISO(dayAfter);
+    }
+
+    function calculateTotal() {
+      const checkinVal = document.getElementById('checkin').value;
+      const checkoutVal = document.getElementById('checkout').value;
+      if (!checkinVal || !checkoutVal) return;
+
+      const d1 = new Date(checkinVal);
+      const d2 = new Date(checkoutVal);
+      let nights = Math.round((d2 - d1) / (1000 * 60 * 60 * 24));
+      if (nights < 1) {
+        nights = 1;
+        const nextDay = new Date(d1);
+        nextDay.setDate(d1.getDate() + 1);
+        document.getElementById('checkout').value = nextDay.toISOString().split('T')[0];
+      }
+
+      const guests = parseInt(document.getElementById('guests').value, 10);
+      const extraGuestsCount = Math.max(0, guests - 2);
+      const petChecked = document.getElementById('opt-pet').checked;
+      const earlyChecked = document.getElementById('opt-early').checked;
+
+      const baseSum = BASE_PRICE_UAH * nights;
+      const extraGuestsSum = extraGuestsCount * EXTRA_GUEST_UAH * nights;
+      const optionsSum = (petChecked ? PET_FEE_UAH : 0) + (earlyChecked ? EARLY_FEE_UAH : 0);
+
+      const subtotal = baseSum + extraGuestsSum + optionsSum;
+      const discount = nights >= 3 ? Math.round(subtotal * 0.10) : 0;
+      const total = subtotal - discount;
+
+      const nightWord = nights === 1 ? 'ніч' : (nights < 5 ? 'ночі' : 'ночей');
+      document.getElementById('summary-nights-label').textContent = `${formatMoney(BASE_PRICE_UAH)} × ${nights} ${nightWord}`;
+      document.getElementById('summary-base').textContent = formatMoney(baseSum);
+
+      const extraRow = document.getElementById('summary-extra-guests-row');
+      if (extraGuestsSum > 0) {
+        extraRow.style.display = 'flex';
+        document.getElementById('summary-extra-guests').textContent = formatMoney(extraGuestsSum);
+      } else {
+        extraRow.style.display = 'none';
+      }
+
+      const optRow = document.getElementById('summary-options-row');
+      if (optionsSum > 0) {
+        optRow.style.display = 'flex';
+        document.getElementById('summary-options').textContent = formatMoney(optionsSum);
+      } else {
+        optRow.style.display = 'none';
+      }
+
+      const discRow = document.getElementById('summary-discount-row');
+      if (discount > 0) {
+        discRow.style.display = 'flex';
+        document.getElementById('summary-discount').textContent = `-${formatMoney(discount)}`;
+      } else {
+        discRow.style.display = 'none';
+      }
+
+      document.getElementById('summary-total').textContent = formatMoney(total);
+      return { checkinVal, checkoutVal, nights, guests, petChecked, totalFormatted: formatMoney(total) };
+    }
+
+    function handleBooking(e) {
+      e.preventDefault();
+      const calc = calculateTotal();
+      const name = document.getElementById('guest-name').value.trim();
+      const phone = document.getElementById('guest-phone').value.trim();
+      const note = document.getElementById('guest-note').value.trim();
+      const code = `#KPL-2026-${Math.floor(1000 + Math.random() * 9000)}`;
+
+      const bookingObj = {
+        code,
+        name,
+        phone,
+        dates: `${calc.checkinVal} → ${calc.checkoutVal}`,
+        guests: calc.guests,
+        pet: calc.petChecked,
+        total: calc.totalFormatted,
+        note
+      };
+
+      const saved = JSON.parse(localStorage.getItem('kpl_bookings') || '[]');
+      saved.unshift(bookingObj);
+      localStorage.setItem('kpl_bookings', JSON.stringify(saved.slice(0, 5)));
+      renderBookings();
+
+      document.getElementById('modal-code').textContent = code;
+      document.getElementById('modal-details').innerHTML = `
+        <div><strong>Гість:</strong> ${name} (${phone})</div>
+        <div><strong>Дати:</strong> ${calc.checkinVal} — ${calc.checkoutVal} (${calc.nights} ноч.)</div>
+        <div><strong>Гостей:</strong> ${calc.guests}${calc.petChecked ? ' + 🐾 улюбленець' : ''}</div>
+        <div><strong>Сума:</strong> ${calc.totalFormatted}</div>
+        ${note ? `<div><strong>Коментар:</strong> ${note}</div>` : ''}
+      `;
+
+      const msgText = encodeURIComponent(
+        `Вітаю! Заявка на бронювання ${code}\n` +
+        `Дворівневі Апартаменти-Лофт (Кам'янець-Подільський)\n` +
+        `Дати: ${calc.checkinVal} — ${calc.checkoutVal}\n` +
+        `Гостей: ${calc.guests}${calc.petChecked ? ' (з тваринкою)' : ''}\n` +
+        `Ім'я: ${name}, тел: ${phone}\n` +
+        `Разом: ${calc.totalFormatted}`
+      );
+      document.getElementById('modal-tg-link').href = `https://t.me/+380970730767?text=${msgText}`;
+
+      const modal = document.getElementById('booking-modal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function closeModal() {
+      const modal = document.getElementById('booking-modal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    function renderBookings() {
+      const saved = JSON.parse(localStorage.getItem('kpl_bookings') || '[]');
+      const box = document.getElementById('my-bookings-box');
+      const list = document.getElementById('bookings-list');
+      if (!saved.length) {
+        box.classList.add('hidden');
+        return;
+      }
+      box.classList.remove('hidden');
+      list.innerHTML = saved.map(b => `
+        <div class="p-3 rounded-xl bg-obsidian/80 border border-white/10 flex justify-between items-center">
+          <div>
+            <span class="font-mono text-gold-400 font-bold">${b.code}</span>
+            <span class="text-gray-300 block">${b.dates} • ${b.guests} гост.${b.pet ? ' 🐾' : ''}</span>
+          </div>
+          <span class="font-bold text-white">${b.total}</span>
+        </div>
+      `).join('');
+    }
+
+    function clearBookings() {
+      localStorage.removeItem('kpl_bookings');
+      renderBookings();
+    }
+
+    function openLightbox(src) {
+      document.getElementById('lightbox-img').src = src;
+      document.getElementById('lightbox').classList.remove('hidden');
+    }
+
+    initDates();
+    calculateTotal();
+    renderBookings();
+  </script>
+</body>
+</html>
